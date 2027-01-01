@@ -1,26 +1,32 @@
 # 2027 Bullet Journal
 
-I built this journal to see a year of little things at a glance. You can start with the same design, choose what you want to track and make it your own.
+I wanted to see a whole year of little things at a glance. How often did I get matcha? Which months did I work out the most? What did I take photos of along the way?
 
-**Set up your own private ChatGPT Site first.** You’ll enter your name and pick your trackers on your private Site. After that, bookmark its link and use it on both your phone and computer.
+I put this on GitHub in a hurry because I wanted to use it on January 1. I deployed mine as a **private ChatGPT Site**. You can use the same design and pick your own trackers.
 
 ![A sample January page with pastel date circles, a matcha sticker and a pink bow](preview.svg)
 
 ## Start here
 
-You’ll need a computer for setup and a personal ChatGPT account with [access to Sites](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites). Use the same account on your phone. In a work or school workspace, administrators may have access.
+1. On a computer, [download the blank journal](https://github.com/cyberjasbytes/bullet-journal/releases/latest/download/bullet-journal-2027.html). Save **bullet-journal-2027.html** to Downloads and leave it closed. You’ll attach it as source code. You don’t need to install anything.
+2. Pick **one** option below. Use a personal account you can also sign into on your phone. Work or school administrators may have access to managed accounts.
+3. Wait until you have a private, saved copy in your account. Then [set it up and test it](#test-your-copy) before adding anything personal.
 
-### 1. Get the blank template
+| Choose one | What to check first |
+| --- | --- |
+| [ChatGPT Sites](#chatgpt-sites) | This is what I used. You need access to Sites. |
+| [Claude Artifacts](#claude-artifacts) | You need a new Artifact with personal storage. Try the phone test before committing to this option. |
+| [Grok Bot Apps](#grok-bot-apps) | You need a paid plan with Cloud Agents in Grok Build. |
 
-[Download bullet-journal-2027.html](https://github.com/cyberjasbytes/bullet-journal/releases/latest/download/bullet-journal-2027.html). Save it to Downloads and leave it closed. This file is an attachment for the next step. You can skip the GitHub code, ZIP files and any installation.
+I haven’t personally tested the Claude or Grok setups. Features can vary by plan. If for some reason these don’t work, please ask your AI to help. There’s a [troubleshooting prompt](#if-you-get-stuck) below.
 
-If you already opened the file and saw the name screen, close that tab. Anything you entered there stays in that browser and won’t transfer automatically.
+**Already seeing the name screen in the downloaded file?** Close it and follow one of the options below. That file saves only in the browser where you opened it. Hosting the file unchanged won’t sync anything. Earlier browser entries won’t transfer automatically.
 
-### 2. Attach it to a new ChatGPT chat
+## ChatGPT Sites
 
-1. Open [ChatGPT](https://chatgpt.com/) on your computer and start a new chat. If ChatGPT shows separate tabs, choose **Work**.
-2. Click **+**, choose the file upload option and select **bullet-journal-2027.html** from Downloads. Attach only the blank template. Leave out your personal photos, entries and backups.
-3. Wait until you see the filename in the chat. Copy the entire prompt below, paste it into that same chat and send it.
+1. Open [ChatGPT](https://chatgpt.com/) and start a new chat. Choose **Work** if you see separate tabs.
+2. Click **+** and attach **bullet-journal-2027.html**. Wait for its name to appear, then send the prompt below.
+3. Open the deployed Site link. In **Share**, confirm only you have access. If you get a preview or a second HTML file, ask ChatGPT to finish deploying the private Site. [OpenAI’s Sites guide](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites)
 
 ```text
 @Sites Build and deploy my own private 2027 bullet journal website from the
@@ -58,26 +64,91 @@ myself. If private access or durable storage is unavailable, stop and tell
 me what is missing. Do not deliver a browser-only copy as the finished Site.
 ```
 
-### 3. Open your private link
+Continue to [Test your copy](#test-your-copy).
 
-1. Wait for ChatGPT to return the **deployed Site URL**. If you only get a preview, stay in that chat and ask ChatGPT to finish the private deployment using the instructions above.
-2. Check **Share** and confirm the Site is private, with no added viewers or editors. Check that ChatGPT reports a connected database and private file storage. A URL by itself doesn’t confirm that syncing works.
-3. Open the Site URL. Enter your name or nickname, select your trackers and choose **Open my journal**. For a quick test, keep Matcha selected. You can change the selection later.
+## Claude Artifacts
 
-### 4. Test the journal before using it
+1. Open [Claude](https://claude.ai/) on the web or desktop. Start a new chat, attach the blank HTML file and send the prompt below. If the file type is rejected, attach a copy with the extension changed from `.html` to `.txt`.
+2. Open the new Artifact in your account. Keep it private. If Claude says you need to publish for storage to work, stop and ask for a new Artifact with personal storage.
+3. Reopen that same Artifact from Claude. Don’t start another copy. [Claude’s storage guide](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) lists the supported plans, a default limit of 100 MB or 25,000 records, and restrictions on image uploads. Photos can use that space quickly.
 
-- **On your computer**, go to **Contents → Food & drink → Matcha**. Pick a date, select **Iced latte**, add a harmless sample photo and choose **Save entry**.
-- **On your phone**, open the same Site URL and sign in to the same account. Your entry and photo should appear without repeating setup. Edit the entry on the phone, save and refresh the computer page. Check that the edit appears.
-- **In a signed-out private window**, open the URL. You should be asked to sign in or denied access. No journal entries or photos should appear.
+```text
+Build a new private Claude Artifact from the attached blank HTML source.
+Use the existing code, design, fonts, mobile layout, tracker fields, calendar
+views, stickers, vision board, photo memories and one-time setup screen.
 
-If a check fails, pause and tell ChatGPT which step failed in the original chat. Ask it to fix that same Site. If everything works, delete the test entry and **bookmark the Site URL on both devices**. Use that bookmark each time you journal.
+Replace browser-only saves with persistent personal Artifact storage.
+Keep everything private to me. Never publish or use shared storage.
+Save my profile, tracker choices, settings, entries, goals and layouts.
+Use private persistent storage for photos and custom stickers. If you
+cannot store images privately or support this on my plan, stop and explain.
+
+Load saved data before showing setup. Only show setup on a confirmed first
+visit. On a load error, offer Retry. Confirm changes only after saving and
+prevent stale edits from overwriting newer ones. Preserve edit, delete,
+Back up and Restore including photos. Ask before replacing saved data.
+
+Use harmless test data to check saving and reopening. Remove only your test
+data. Tell me how to reopen this same Artifact and what I need to verify on
+my phone. Keep my journal data out of chat, source code and external services.
+```
+
+Continue to [Test your copy](#test-your-copy).
+
+## Grok Bot Apps
+
+1. Open [Grok](https://grok.com/) and start a chat with Grok Bot. Attach the blank HTML file and send the prompt below. If the Bot can’t read the file, ask how to import just the blank source into Grok Build.
+2. Open the preview in the tray. Keep it empty. Confirm the app will require your sign-in and restrict access to you before choosing **Publish**. If checks fail, have the Bot fix them first.
+3. In **Apps → your app → Access → Who can access**, choose **People you invite** and leave the invite list empty. Verify only you have access. Save the live app link. [Grok Bot Apps guide](https://docs.grok.com/grok-bot/apps)
+
+```text
+Use a Grok Build Cloud Agent to build a private hosted app from the attached
+blank HTML source. Use its actual code. Preserve the fonts, mobile design,
+tracker fields, calendar views, stickers, photos, goals and one-time setup.
+
+Require Grok Build sign-in and restrict every page, record and upload to me
+on the server. No public or team access. Replace browser-only persistence
+with the app’s Postgres database for my profile, trackers, settings, entries,
+goals and layouts. Store photos and custom stickers privately, with an
+ownership check on every read and write. Keep personal data out of source,
+logs and public assets. If private storage or access is unavailable, stop.
+
+Load saved data first. Show setup only if no saved journal exists. Offer
+Retry on errors. Confirm saves after they succeed and prevent stale writes.
+Keep edit, delete, Back up and Restore working with photos. Ask before
+restoring. Test with harmless data, remove only your test records and tell
+me what passed. Show me the preview and how to publish for my account only.
+```
+
+## Test your copy
+
+1. **Check access first.** Open the private link in a signed-out window. You should get a sign-in prompt or access denied. If the journal opens, stop and fix access.
+2. **Personalize it once.** In your signed-in copy, enter a nickname, keep Matcha selected and choose **Open my journal**. Go to **Contents → Food & drink → Matcha**. Pick a date, select **Iced latte**, attach a harmless photo and choose **Save entry**. Refresh and check both are still there.
+3. **Check your phone.** Sign in with the same account and open the same link or Artifact. Your entry and photo should appear without repeating setup. Edit the test entry on your phone. Refresh on your computer and look for that edit.
+4. **Delete the test entry** and check both devices. Bookmark the private link or keep using the same saved Artifact. If setup unexpectedly reappears, stop and ask for help before saving over anything.
 
 ## Where your journal lives
 
-Each person sets up a separate Site in their own account. After the storage checks pass, the Site database holds your entries and settings. Private file storage holds your uploads. GitHub contains the blank template. The person who made the template does not receive your entries or get access to your Site through this setup.
+GitHub holds the blank template. Each person creates a separate copy in their own account. I don’t get your entries through this template. Ask your AI to confirm which storage it actually connected and how it protects uploaded files.
 
-- **Privacy.** Keep your Site private. Share this repository with friends so they can make their own copies. Keep sensitive information, including protected health information and payment card details, out of the Site. See [OpenAI’s Sites guidelines](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites).
-- **Backups.** Use **Contents → Settings & backup → Back up** periodically. Keep the exported JSON somewhere private. It can include your entries and photos and may be unencrypted. Restoring a backup replaces the destination journal. A Site code rollback won’t restore your records or photos.
+- **ChatGPT Sites** uses a Site database for entries and settings and private Site file storage for uploads when configured as above.
+- **Claude** keeps records in the Artifact’s personal storage. Verify that image uploads persist in your account.
+- **Grok Build** uses the app’s Postgres database. Have the Bot identify the private storage it used for photos before you add any.
+
+Keep the journal private and turn on multi-factor authentication. Share the blank template with friends. Editors may be able to read stored data or change how the app handles it. Keep medical records, payment card details, passwords and travel documents out of the journal. [OpenAI’s rules for Sites](https://help.openai.com/en/articles/20001337-understanding-responsibilities-for-your-chatgpt-sites)
+
+Use **Contents → Settings & backup → Back up** periodically. Treat the exported JSON as an unencrypted copy of your entries and photos. Save it in an encrypted location. **Restore** replaces the destination journal. Rolling back Site code won’t recover deleted records or photos.
+
+## If you get stuck
+
+Paste this into the chat that built your journal. Describe the failed step without sending your actual journal, backup or personal photos.
+
+```text
+Help me finish setting up my private journal. I got stuck at [step].
+I expected [what should happen] and saw [what happened]. Check my plan,
+access settings and storage. Fix the existing copy without deleting or
+overwriting my data or making it public. Tell me exactly what to click next.
+```
 
 ## Make it yours
 
