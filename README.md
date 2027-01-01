@@ -1,81 +1,83 @@
 # 2027 Bullet Journal
 
-**First, [download the blank journal](https://github.com/cyberjasbytes/bullet-journal/releases/latest/download/bullet-journal-2027.html) on your computer.** You only need the file called `bullet-journal-2027.html`. If the link doesn't start a download, open [Releases](https://github.com/cyberjasbytes/bullet-journal/releases/latest), expand **Assets** and select that file.
+I built this journal to see a year of little things at a glance. You can start with the same design, choose what you want to track and make it your own.
 
-**Before you enter your name, choose where you want to keep your journal.** Pick one path. You can skip the other.
-
-| How do you want to use it? | What to do with the download | Where your data lives |
-| --- | --- | --- |
-| [A. On one computer, including offline](#a-use-it-on-one-computer) | Double-click the file. No ChatGPT setup needed. | In the browser profile on that computer. |
-| [B. On a phone and computer with sync](#b-use-it-on-a-phone-and-computer) | Attach the blank file to ChatGPT and set up a private Site first. | In your Site’s database and private file storage once ChatGPT connects them. |
-
-GitHub holds the blank app. It never receives your journal entries from this download. You don’t need to clone the repository, install software or create your own repository.
+**Set up your own private ChatGPT Site first.** You’ll enter your name and pick your trackers on your private Site. After that, bookmark its link and use it on both your phone and computer.
 
 ![A sample January page with pastel date circles, a matcha sticker and a pink bow](preview.svg)
 
-## A. Use it on one computer
+## Start here
 
-1. Move `bullet-journal-2027.html` from **Downloads** into a permanent folder, such as **Documents → Journal**. Keep its name and location the same after setup.
-2. Double-click it. If you see code, right-click the file and choose **Open With** and a web browser. Use a regular window in a browser profile you control. Avoid private or incognito windows.
-3. On the welcome screen, enter your name or nickname. Choose your trackers. To add your own, type names separated by commas under **Add your own**. Select **Open my journal**.
-4. **Try one entry before you rely on it.** For example, leave Matcha selected, open **Contents → Food & drink → Matcha**, choose a date, select **Iced latte** and click **Save entry**.
-5. Close the tab. Open the same file again in the same browser profile. You should land on **All entries** for the current month. Check that your name and test entry are there. Bookmark this page for next time.
+You’ll need a computer for setup and a personal ChatGPT account with [access to Sites](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites). Use the same account on your phone. In a work or school workspace, administrators may have access.
 
-**Where exactly is it saved?** The HTML file runs the app. Your browser saves your name, tracker choices, entries, goals and settings in its local storage (`localStorage`). Resized entry and goal photos normally go into a separate browser database (`IndexedDB`). If that database is unavailable, the app can store photos with the entries instead. The browser manages both stores. You won’t find your entries inside the HTML file or in a folder beside it.
+### 1. Get the blank template
 
-**If setup appears again**, check the original file path, browser and profile before entering your name again. A new download, a moved file, another browser or cleared browser data can give you a blank journal. [Browser support for local files varies](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage). If you see **Temporary session** or **Storage unavailable**, back up before closing the tab. Anyone who can open the file in your browser profile may be able to view your journal.
+[Download bullet-journal-2027.html](https://github.com/cyberjasbytes/bullet-journal/releases/latest/download/bullet-journal-2027.html). Save it to Downloads and leave it closed. This file is an attachment for the next step. You can skip the GitHub code, ZIP files and any installation.
 
-### Make a backup you can find
+If you already opened the file and saw the name screen, close that tab. Anything you entered there stays in that browser and won’t transfer automatically.
 
-1. Open **Contents → Settings & backup** and scroll to **Backup & restore**.
-2. Select **Back up**. Look in your browser’s downloads for a dated file such as `Journal-2027-2027-01-01.json`.
-3. That JSON file is your portable backup. Save it somewhere private. It contains your journal and resized photos and is unencrypted. Keep original photos separately. Back up regularly and before moving the HTML file, changing browsers, clearing browser data or installing an update.
+### 2. Attach it to a new ChatGPT chat
 
-**Moving to another computer?** Open a blank copy there. Choose **Restore a backup** on the first screen and select your JSON file. In an existing journal, use **Contents → Settings & backup → Restore**. Restore replaces the destination journal, so back it up first. This is a one-time copy. Later edits on the two computers will be separate.
-
-## B. Use it on a phone and computer
-
-**Start with the blank download. You can leave it unopened.** Each person creates their own private Site. Hosting the HTML unchanged still saves entries in each browser. The steps below ask ChatGPT to change how the app saves and loads data.
-
-**Privacy note.** Keep sensitive information such as protected health information and payment card details out of Sites. Check the [ChatGPT Sites guidelines](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) before importing a backup. If it contains sensitive records, keep that journal local.
-
-1. On a computer, sign in to [ChatGPT](https://chatgpt.com/) with the account you want to use on both devices. For a personal journal, use a personal account. Workspace admins may have access to Sites in a managed workspace. Check [Sites availability and instructions](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) if you don’t see it.
-2. Start a new chat on the web or desktop. If you see a **Work** tab, select it. Use the attachment button to add **`bullet-journal-2027.html`**. Keep your backup, private notes and photos out of the chat.
-3. Copy the entire request below into that chat and send it.
+1. Open [ChatGPT](https://chatgpt.com/) on your computer and start a new chat. If ChatGPT shows separate tabs, choose **Work**.
+2. Click **+**, choose the file upload option and select **bullet-journal-2027.html** from Downloads. Attach only the blank template. Leave out your personal photos, entries and backups.
+3. Wait until you see the filename in the chat. Copy the entire prompt below, paste it into that same chat and send it.
 
 ```text
-@Sites Create a private website for my own 2027 bullet journal using the attached
-HTML file as the starting code. Keep the existing design, trackers, calendars,
-photo memories, vision board and mobile layout. Start with an empty journal.
+@Sites Build and deploy my own private 2027 bullet journal website from the
+attached HTML file. Use its actual code. Keep the layout, fonts, colors,
+trackers, calendar views, stickers, photo memories and vision board.
+Start with an empty journal. Keep the mobile layout and the name and tracker
+setup screen. Let me personalize it on the deployed Site.
 
-Require me to sign in and keep access restricted to my account. Use the Site’s
-database for my name, selected trackers, settings, entries, goals and page layouts.
-Use private Site file storage for photos, custom stickers and uploaded images.
-Check access on the server for every read and write, including image requests.
-Do not put my data into public files or rely on browser storage for syncing.
+Keep the Site private to my account. Use ChatGPT sign-in and enforce owner
+access on the server for every record, file and image request. Do not make
+the Site public, invite anyone or allow anonymous access.
 
-Load my saved journal before showing setup. Ask for my name and trackers only
-if no journal exists. If loading fails, show a retry option. Never overwrite
-an existing journal with a blank one. Confirm saves only after they succeed
-on the server and warn me if another device has made a newer edit.
+The template saves in the browser. Replace that behavior with persistent
+server storage. Use the Site database for my name, tracker choices, entries,
+settings, goals and page layouts. Use private Site file storage for photos,
+custom stickers and uploaded images. Connect all create, read, edit and
+delete actions to that storage. Keep private content out of the source
+code, public assets and logs.
 
-Keep Back up and Restore compatible with the original JSON format, including
-photos. Test creating, editing and deleting a sample entry and photo across
-two sessions. Check that signed-out visitors cannot read any of my data.
+On each visit, load my saved journal first. Only show setup if the server
+confirms I have no journal yet. If loading fails, offer Retry. Never replace
+existing data with an empty journal. Confirm saves only after the server
+accepts them and prevent an older tab from overwriting a newer change.
 
-Deploy privately and give me the Site URL. Tell me where entries and photos
-are stored and what you tested. If private storage or sign-in is unavailable,
-stop and explain what is missing. Do not share the Site with anyone else.
+Keep the journal’s Back up and Restore controls working with the hosted
+data, including photos. Require confirmation before replacing my data.
+
+Test with harmless sample data. Verify that entries and photos survive
+a refresh, load in a second signed-in session, and are inaccessible when
+signed out. Remove only the test data you created. Leave my journal blank.
+
+Deploy privately. Give me the private Site URL, explain where entries and
+photos are saved, and tell me which checks passed and which I should do
+myself. If private access or durable storage is unavailable, stop and tell
+me what is missing. Do not deliver a browser-only copy as the finished Site.
 ```
 
-4. Review the result. Confirm ChatGPT connected **both** a database and private file storage. Open **Share** and check that access is private. If ChatGPT only produced a preview, ask it to deploy privately and give you the URL. Keep that URL bookmarked.
-5. **Open that URL on your computer.** Enter your name and choose trackers there. Choose **Open my journal**, then save a harmless test entry and a sample photo. Use a picture you wouldn’t mind someone seeing.
-6. **Open the same URL on your phone** and sign in to the same account. You should see your journal without repeating setup. Check the test entry and photo. Edit the entry on your phone, save, then refresh the computer page. Confirm the change appears.
-7. Open the URL in a signed-out private window. Verify that you cannot see the journal or photos. If setup repeats, changes don’t carry over or someone else can see your data, stop and ask ChatGPT to fix the same Site before using it.
+### 3. Open your private link
 
-**After setup**, return to the private URL on either device. Double-clicking the downloaded HTML file opens a separate local journal. Keep using the journal’s **Back up** feature for your own copies. Restoring an earlier Site code version does not restore your records or uploaded files.
+1. Wait for ChatGPT to return the **deployed Site URL**. If you only get a preview, stay in that chat and ask ChatGPT to finish the private deployment using the instructions above.
+2. Check **Share** and confirm the Site is private, with no added viewers or editors. Check that ChatGPT reports a connected database and private file storage. A URL by itself doesn’t confirm that syncing works.
+3. Open the Site URL. Enter your name or nickname, select your trackers and choose **Open my journal**. For a quick test, keep Matcha selected. You can change the selection later.
 
-**Already started locally?** Make a [local backup](#make-a-backup-you-can-find). After testing the private Site, use **Restore** inside that Site to import the JSON. This replaces its test data. Verify a few entries and photos on both devices, keep the original backup and use the Site URL going forward. No automatic transfer happens between the file and the Site.
+### 4. Test the journal before using it
+
+- **On your computer**, go to **Contents → Food & drink → Matcha**. Pick a date, select **Iced latte**, add a harmless sample photo and choose **Save entry**.
+- **On your phone**, open the same Site URL and sign in to the same account. Your entry and photo should appear without repeating setup. Edit the entry on the phone, save and refresh the computer page. Check that the edit appears.
+- **In a signed-out private window**, open the URL. You should be asked to sign in or denied access. No journal entries or photos should appear.
+
+If a check fails, pause and tell ChatGPT which step failed in the original chat. Ask it to fix that same Site. If everything works, delete the test entry and **bookmark the Site URL on both devices**. Use that bookmark each time you journal.
+
+## Where your journal lives
+
+Each person sets up a separate Site in their own account. After the storage checks pass, the Site database holds your entries and settings. Private file storage holds your uploads. GitHub contains the blank template. The person who made the template does not receive your entries or get access to your Site through this setup.
+
+- **Privacy.** Keep your Site private. Share this repository with friends so they can make their own copies. Keep sensitive information, including protected health information and payment card details, out of the Site. See [OpenAI’s Sites guidelines](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites).
+- **Backups.** Use **Contents → Settings & backup → Back up** periodically. Keep the exported JSON somewhere private. It can include your entries and photos and may be unencrypted. Restoring a backup replaces the destination journal. A Site code rollback won’t restore your records or photos.
 
 ## Make it yours
 
@@ -89,17 +91,3 @@ stop and explain what is missing. Do not share the Site with anyone else.
 | Celebrate a goal | Add a picture and goal to **Vision board**. When it happens, choose **Mark accomplished** to record the milestone. |
 
 Built-in trackers have their own fields. A new page you type in starts with a calendar and notes.
-
-## Optional ways to customize the code
-
-### With ChatGPT
-
-For changes beyond the built-in settings, attach a fresh copy of the downloaded HTML file to a new chat. Leave out your backup. Try a specific request like this one.
-
-> Edit the attached HTML file directly. Keep the design, month, quarter and year views, and backup compatibility. Add a Tennis tracker with court, singles or doubles, and minutes played. Keep everything in one offline HTML file. Return the complete edited file for download. Please leave it unpublished.
-
-Test the result with sample entries before restoring a real backup. Keep the previous version and backup until you have checked that your data and photos are intact.
-
-### With GitHub
-
-To keep your own code changes, select **Use this template → Create a new repository**. Give it a name, choose **Private** and create it. The entire app is in `index.html`. Open it directly in a browser to test your edits. There are no packages to install or build commands to run.
