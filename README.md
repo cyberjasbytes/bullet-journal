@@ -4,6 +4,9 @@ I wanted to see a whole year of little things at a glance. How often did I get m
 
 I put this on GitHub in a hurry because I wanted to use it on January 1. I deployed mine as a **private ChatGPT Site**. You can use the same design and pick your own trackers.
 
+> **A quick privacy note**
+> I use mine for everyday things like tracking matcha and workouts. **There’s no client-side encryption** in this template. Keeping your journal private limits who can open it, but the hosting service can still read the entries and photos you save. Downloaded backups are unencrypted too. Only log what you’re comfortable storing with your provider.
+
 ![A sample January page with pastel date circles, a matcha sticker and a pink bow](preview.svg)
 
 ## Start here
